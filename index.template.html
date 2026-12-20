@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#050912" />
+  <title>雨夜の街角 — HOSHI MART</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #050912;
+    }
+    body {
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior: none;
+    }
+    #scene {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      display: block;
+      outline: none;
+      touch-action: none;
+      cursor: grab;
+      opacity: 0;
+      transition: opacity 1.6s ease;
+    }
+    #scene.ready { opacity: 1; }
+    body.dragging #scene { cursor: grabbing; }
+    #fallback {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      box-sizing: border-box;
+      color: #dbe8fb;
+      background: #050912;
+      text-align: center;
+      font-family: "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+      font-size: 15px;
+      letter-spacing: 0.06em;
+      line-height: 1.9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="scene" role="img" aria-label="雨の夜のコンビニ街角をかたどったミニチュアジオラマ"></canvas>
+  <div id="fallback">この街角を表示するには WebGL 2 に対応したブラウザが必要です。<br />WebGL 2 is required to view this diorama.</div>
+  <script>/*__BUNDLE__*/</script>
+</body>
+</html>

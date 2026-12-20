@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Local caches and build/test scratch space
+.npm-cache/
+shots/
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

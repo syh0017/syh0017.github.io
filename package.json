@@ -1,0 +1,22 @@
+{
+  "name": "rainy-night-corner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A rainy-night Japanese convenience-store corner rendered as an interactive, toon-shaded collectible diorama.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "shoot": "node tools/shoot.mjs",
+    "verify": "node tools/verify.mjs",
+    "fonts": "node tools/build-fonts.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/m-plus-rounded-1c": "^5.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.53.0"
+  }
+}
